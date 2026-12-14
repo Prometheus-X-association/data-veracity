@@ -7,15 +7,15 @@ authors = [{ name = "FTSRG", email = "bpeter@edu.bme.hu" }]
 license = "Apache-2.0"
 requires-python = ">=3.10"
 dependencies = [
-    "asyncpg>=0.30.0",
-    "fastapi~=0.136.3",
-    "joserfc>=1.7.4",
-    "multiformats>=0.3.1",
-    "pydantic>=2.10.6",
-    "pydantic-settings>=2.5.0",
-    "pyyaml>=6.0",
-    "structlog>=25.1.0",
-    "uvicorn>=0.34.3",
+	"asyncpg>=0.30.0",
+	"fastapi~=0.136.3",
+	"joserfc>=1.7.4",
+	"multiformats>=0.3.1",
+	"pydantic>=2.10.6",
+	"pydantic-settings>=2.5.0",
+	"pyyaml>=6.0",
+	"structlog>=25.1.0",
+	"uvicorn>=0.34.3",
 ]
 classifiers = ["Private :: Do Not Upload"]
 
@@ -26,15 +26,18 @@ dva-vc-manager = "dva_vc_manager.main:cli"
 requires = ["hatchling"]
 build-backend = "hatchling.build"
 
+[tool.uv]
+constraint-dependencies = ["anyio>=4.14.2"]
+
 [tool.hatch.build.targets.wheel]
 packages = ["src/dva_vc_manager"]
 
 [dependency-groups]
 dev = [
-    "pytest>=8.3.5",
-    "pytest-asyncio>=0.24.0",
-    "ruff>=0.14.0",
-    "httpx2>=2.9.1",
+	"pytest>=8.3.5",
+	"pytest-asyncio>=0.24.0",
+	"ruff>=0.14.0",
+	"httpx2>=2.9.1",
 ]
 
 [tool.pytest.ini_options]
